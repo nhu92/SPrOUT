@@ -72,6 +72,11 @@ Existing family/genus outputs and their broad search admissions were not rerun o
     text += 'Input tree hashes were checked against the original sealed run and rechecked before/after inference; all raw exon scores reproduce every output set. '
     text += 'All 100 outputs were audited and sealed before this evaluation. Literal order labels are Table S1 column G, independently checked with openpyxl and workbook ZIP/XML locally; the workbook was not uploaded. '
     text += 'See `PLAN.md`, `PROTOCOL.json`, `MODEL_FROZEN.json`, `PREDICTION_SEAL.json`, `EVALUATION_AUDIT.json`, and `artifacts/` for source, checkpoint, raw results and provenance.\n\n'
+    if (output/'RECOVERY.json').exists():
+        text += 'One initial task (index 35) failed because an ID guard normalized both a raw query ID and its `_R_` orientation-prefixed counterpart to the same string. '
+        text += 'The repair normalizes reference IDs only and retains both distinct raw query leaves. Their support still counts once per gene. '
+        text += 'Only this failed sample was rerun; the other 99 predictions, checkpoint, thresholds, original inference source and all input trees were preserved. '
+        text += 'The original failure and repair code are retained in the raw archive and `RECOVERY.json`. No mixture accuracy was evaluated before this repair.\n\n'
     text += '## Interpretation limits\n\n'
     text += 'This is a retrospective experiment on a known cohort whose earlier truth had already been inspected. '
     text += 'The prior genus-development ten and other ninety are reported separately; neither is a new independent biological cohort. '

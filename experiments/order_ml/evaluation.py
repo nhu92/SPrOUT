@@ -39,6 +39,17 @@ def complete(batch):
     if sha(batch/'model/model.joblib') != frozen['model_sha256']:
         raise ValueError('Checkpoint mismatch')
     thresholds = read(batch/'model/THRESHOLDS.json')
+    if (batch/'RECOVERY.json').exists():
+        repair = read(batch/'RECOVERY.json')
+        if repair['checkpoint_sha256'] != frozen['model_sha256'] or repair['model_freeze_sha256'] != sha(batch/'MODEL_FROZEN.json'):
+            raise ValueError('Recovery changed frozen model')
+        if repair['thresholds_sha256'] != sha(batch/'model/THRESHOLDS.json'):
+            raise ValueError('Recovery changed thresholds')
+        for name, digest in repair['repair_source_sha256'].items():
+            if sha(batch/'recovery'/name) != digest:
+                raise ValueError('Recovery adapter changed')
+        if not (batch/'recovery/original_failed_sample/FAILED').exists():
+            raise ValueError('Original failed attempt not preserved')
     for row in selected:
         directory = batch/'samples'/row['project']
         if (directory/'FAILED').exists() or not (directory/'SUCCESS').exists():
@@ -97,6 +108,8 @@ def seal(batch, output, original):
              'predictions.json', 'TIMINGS.json', 'AUDIT.json', 'PREDICTIONS_COMPLETE')
     for name in files:
         shutil.copy2(batch/name, output/name)
+    if (batch/'RECOVERY.json').exists():
+        shutil.copy2(batch/'RECOVERY.json', output/'RECOVERY.json')
     for name in ('TRAINING.json', 'THRESHOLDS.json', 'CATALOG.json'):
         shutil.copy2(batch/'model'/name, output/name)
     export = [{'sample': r['sample'], 'method': method, 'order': order}

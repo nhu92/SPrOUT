@@ -16,6 +16,7 @@ from threadpoolctl import threadpool_limits
 
 from experiments.reference_atlas.transfer import taxonomy, tree_distances, profiles, FEATURES
 from .common import dump, read, sha, stable, choose_thresholds, reference_metrics
+from .leaves import reference_indices
 
 
 def order_taxa(taxa):
@@ -85,19 +86,8 @@ def build_trees(reference, output, workers=8):
 
 def block(tree, catalog, project=None):
     names, distances = tree_distances(tree)
-    normalized = {name.strip("'").removeprefix('_R_'): i for i, name in enumerate(names)}
-    if len(normalized) != len(names):
-        raise ValueError('Duplicate normalized leaf IDs')
-    refs, taxa = [], []
-    for species, rec in sorted(catalog.items()):
-        if rec['name'] not in normalized:
-            raise ValueError('Frozen eligible reference missing: '+rec['name'])
-        refs.append(normalized[rec['name']])
-        taxa.append((rec['order'], '', species))
+    refs, taxa, queries = reference_indices(names, catalog, project)
     refs = np.array(refs, dtype=int)
-    queries = [i for i, n in enumerate(names) if project and project in n]
-    if project and not queries:
-        raise ValueError('No mixture query leaves: '+str(tree))
     return (distances[np.ix_(refs, refs)], order_taxa(taxa),
             distances[np.ix_(queries, refs)], [names[i] for i in queries])
 

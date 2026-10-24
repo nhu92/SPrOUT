@@ -2,6 +2,7 @@ import subprocess
 import sys
 
 import numpy as np
+import pytest
 
 from experiments.order_ml.common import quorum, combine, choose_thresholds, reference_metrics
 from experiments.order_ml.model import order_taxa, pseudo_features
@@ -93,3 +94,22 @@ def test_catalog_coverage_duplicate_accessions_and_whole_order_split(tmp_path):
     assert len(split['fit']) == 12
     assert not set(split['fit']) & set(split['calibration']+split['test'])
     assert not set(split['calibration']) & set(split['test'])
+
+
+def test_query_orientation_aliases_remain_distinct_without_collapsing_references(tmp_path):
+    from experiments.order_ml.model import block
+    tree = tmp_path/'orientation.tre'
+    tree.write_text('(A_F_G_alpha:1,B_F_H_beta:2,mix_1_contig:3,_R_mix_1_contig:4);')
+    catalog = {'g_alpha': {'name': 'A_F_G_alpha', 'order': 'A'},
+               'h_beta': {'name': 'B_F_H_beta', 'order': 'B'}}
+    d, taxa, q, names = block(tree, catalog, 'mix_1')
+    assert names == ['mix_1_contig', '_R_mix_1_contig']
+    assert q.tolist() == [[4., 5.], [5., 6.]]
+    assert d.tolist() == [[0., 3.], [3., 0.]]
+    assert list(taxa[:, 1]) == ['A', 'B']
+
+
+def test_duplicate_reference_orientation_aliases_still_fail():
+    from experiments.order_ml.leaves import reference_indices
+    with pytest.raises(ValueError, match='Duplicate normalized reference'):
+        reference_indices(['A_F_G_alpha', '_R_A_F_G_alpha', 'mix_1_query'], {}, 'mix_1')

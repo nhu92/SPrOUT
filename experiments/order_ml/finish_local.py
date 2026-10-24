@@ -74,6 +74,8 @@ def finish(run):
     artifacts = output/'artifacts'; artifacts.mkdir()
     for name in ('payload.tar.gz', 'PAYLOAD.json', 'JOBS.json', 'tests_prelaunch.log'):
         shutil.copy2(run/name, artifacts/name)
+    for name in ('LAUNCH_AUDIT.json', 'RECOVERY_LAUNCH.json', 'recovery_payload.tar.gz', 'tests_recovery.log'):
+        if (run/name).exists(): shutil.copy2(run/name, artifacts/name)
     if archive.stat().st_size <= 40*1024*1024:
         shutil.copy2(archive, artifacts/'results.tar.gz')
     else:
@@ -86,7 +88,8 @@ def finish(run):
                 path = artifacts/f'results.tar.gz.part{len(parts)+1:03d}'; path.write_bytes(content)
                 parts.append({'file': path.name, 'sha256': sha(path)})
         dump(artifacts/'ARCHIVE_PARTS.json', {'concatenate_in_order': parts, 'complete_archive_sha256': expected})
-    accounting = ssh('sacct -P -j '+','.join(jobs.values())+' --format=JobID,JobName,State,Submit,Start,End,Elapsed,TotalCPU,AllocCPUS,MaxRSS,ExitCode')
+    all_jobs = list(dict.fromkeys(list(jobs.values())+list(state.get('original_jobs', {}).values())))
+    accounting = ssh('sacct -P -j '+','.join(all_jobs)+' --format=JobID,JobName,State,Submit,Start,End,Elapsed,TotalCPU,AllocCPUS,MaxRSS,ExitCode')
     (artifacts/'SLURM_ACCOUNTING.psv').write_text(accounting+'\n', encoding='utf-8')
     dump(output/'DOWNLOAD_AUDIT.json', {'remote_archive_sha256': expected, 'local_archive_sha256': sha(archive),
          'safe_extraction_filter': 'data', 'all100_raw_scores_reproduced': True, 'truth_uploaded': False,

@@ -27,7 +27,7 @@ def launch(directory):
     repo = Path(__file__).resolve().parents[2]; directory = directory.resolve(); directory.mkdir(parents=True, exist_ok=True)
     if (directory/'JOBS.json').exists():
         raise FileExistsError('Jobs already submitted; inspect rather than duplicate')
-    files = [Path('experiments/order_ml')/name for name in ('__init__.py', 'common.py', 'model.py', 'runner.py')]
+    files = [Path('experiments/order_ml')/name for name in ('__init__.py', 'common.py', 'model.py', 'runner.py', 'leaves.py')]
     files += [Path('experiments/reference_atlas/transfer.py')]
     request = {'source': SOURCE, 'reference': REFERENCE, 'root': ROOT, 'primary': 'z_plus_ml_specificity',
                'plan_sha256': sha(repo/'experiments/order_ml/PLAN.md'),
