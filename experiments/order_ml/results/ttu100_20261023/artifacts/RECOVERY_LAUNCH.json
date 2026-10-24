@@ -1,0 +1,16 @@
+{
+  "original_jobs": {
+    "prepare": "26235117",
+    "array": "26235118",
+    "collect": "26235121"
+  },
+  "jobs": {
+    "prepare": "26235117",
+    "repair": "26250695",
+    "collect": "26250696"
+  },
+  "recovery_payload_sha256": "cc24d4ccbf1fd7c018941c346645918b9b6fdb29ad3e434cf1a403ca606989cb",
+  "model_sha256_unchanged": "33cdcd483df7f29102fb3315648aff51cb87bdd68299a2785c816def5e7ff6ff",
+  "new_threshold_selection": false,
+  "mixture_accuracy_not_yet_evaluated": true
+}

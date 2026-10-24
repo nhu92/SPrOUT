@@ -1,0 +1,13 @@
+{
+  "root": "/lustre/scratch/nhu/202609/ttu_order_ml100_20261023",
+  "jobs": {
+    "prepare": "26235117",
+    "repair": "26250695",
+    "collect": "26250696"
+  },
+  "original_jobs": {
+    "prepare": "26235117",
+    "array": "26235118",
+    "collect": "26235121"
+  }
+}

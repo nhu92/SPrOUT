@@ -1,0 +1,18 @@
+{
+  "jobs": {
+    "prepare": "26235117",
+    "array": "26235118",
+    "collect": "26235121"
+  },
+  "array": "0-99",
+  "array_concurrency_throttle": null,
+  "substantial_computation": "TTU Slurm nocona",
+  "pretraining_implementation_fixes_before_freeze": [
+    "coverage counts species keys rather than dict values",
+    "force abstention if reference specificity target unavailable",
+    "link reused-tree manifests to original local seal"
+  ],
+  "frozen_training_sources_edited_after_model_fit": false,
+  "all_tests": "63 passed; 14 Matplotlib deprecation warnings",
+  "truth_uploaded": false
+}

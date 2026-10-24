@@ -1,0 +1,8 @@
+{
+  "source": "/lustre/scratch/nhu/202609/ttu_hierarchy100_20261022",
+  "reference": "/lustre/scratch/nhu/202609/ttu_100mixes10_20261013/order_reference",
+  "root": "/lustre/scratch/nhu/202609/ttu_order_ml100_20261023",
+  "primary": "z_plus_ml_specificity",
+  "plan_sha256": "fd7597b9ea0a3d5861b4cbd6f47973481691948d7b9830d60cbdc27c3c952be3",
+  "branch": "experiment/order-ml100-20261023"
+}

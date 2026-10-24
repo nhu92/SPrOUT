@@ -1,0 +1,9 @@
+{
+  "all100_sealed_before_evaluation": true,
+  "literal_order_truth_openpyxl_XML_agree": true,
+  "all_raw_scores_reproduce_predictions": true,
+  "baseline_matches_prior_seal": true,
+  "truth_uploaded": false,
+  "independent_biological_validation": false,
+  "mixture_accuracy_used_to_select_threshold": false
+}

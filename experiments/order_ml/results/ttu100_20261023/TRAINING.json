@@ -1,0 +1,379 @@
+{
+  "schema": "order-full-profile-v1",
+  "model_sha256": "33cdcd483df7f29102fb3315648aff51cb87bdd68299a2785c816def5e7ff6ff",
+  "features": [
+    "nearest",
+    "mean_distance",
+    "sibling_margin",
+    "centered_profile_rmse",
+    "profile_correlation",
+    "profile_offset",
+    "distance_rank"
+  ],
+  "split": {
+    "calibration": [
+      "Laurales",
+      "Chloranthales",
+      "Canellales",
+      "Lamiales",
+      "Poales",
+      "Dipsacales",
+      "Sapindales",
+      "Pandanales",
+      "Asterales",
+      "Oxalidales"
+    ],
+    "test": [
+      "Arecales",
+      "Malpighiales",
+      "Alismatales",
+      "Proteales",
+      "Caryophyllales",
+      "Fagales",
+      "Magnoliales",
+      "Saxifragales",
+      "Asparagales",
+      "Berberidopsidales"
+    ],
+    "fit": [
+      "Boraginales",
+      "Fabales",
+      "Austrobaileyales",
+      "Myrtales",
+      "Rosales",
+      "Ranunculales",
+      "Geraniales",
+      "Aquifoliales",
+      "Vitales",
+      "Garryales",
+      "Gentianales",
+      "Commelinales",
+      "Zygophyllales",
+      "Solanales",
+      "Apiales",
+      "Cornales"
+    ],
+    "anchor_only": [
+      "Acorales",
+      "Amborellales",
+      "Brassicales",
+      "Buxales",
+      "Celastrales",
+      "Ceratophyllales",
+      "Crossosomatales",
+      "Cucurbitales",
+      "Dioscoreales",
+      "Ericales",
+      "Gunnerales",
+      "Icacinales",
+      "Malvales",
+      "Nymphaeales",
+      "Petrosaviales",
+      "Piperales",
+      "Santalales",
+      "Trochodendrales"
+    ]
+  },
+  "fit_rows": 7740,
+  "fit_species": 32,
+  "fit_order_absent_negatives": 1548,
+  "fit_labels": {
+    "1": 1548,
+    "0": 6192
+  },
+  "calibration_species": 21,
+  "test_species": 21,
+  "thresholds": {
+    "balanced": {
+      "threshold": 0.75,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8809523809523809
+    },
+    "specificity": {
+      "threshold": 0.82,
+      "species": 21,
+      "known_correct_acceptance": 0.7142857142857143,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428572
+    },
+    "specificity_target_met": true
+  },
+  "reference_test": {
+    "balanced": {
+      "threshold": 0.75,
+      "species": 21,
+      "known_correct_acceptance": 0.5714285714285714,
+      "absent_species_rejection": 0.8571428571428571,
+      "known_species_any_wrong_order": 0.09523809523809523,
+      "balanced_reference_utility": 0.7142857142857142
+    },
+    "specificity": {
+      "threshold": 0.82,
+      "species": 21,
+      "known_correct_acceptance": 0.42857142857142855,
+      "absent_species_rejection": 0.9047619047619048,
+      "known_species_any_wrong_order": 0.09523809523809523,
+      "balanced_reference_utility": 0.6666666666666666
+    }
+  },
+  "trees": [
+    {
+      "gene": "4691",
+      "tree_sha256": "ee13c5a69eaa2516b94f3f2dcaf94c62b55acfe7437f84d4478f4b11d6c97af0",
+      "alignment_sha256": "bd5a0833f2a2614719faa4652565fe00a48812a3e4a8c335626078325e64dc42"
+    },
+    {
+      "gene": "5064",
+      "tree_sha256": "beba124148503c6c4389929fe8ec4e0708d0bc88b997a7f760ea029cb9b7fdad",
+      "alignment_sha256": "b4f47deb9cb6a7dc40a027fc5b335c15ca672567da992bb00b8a983fd4311e81"
+    },
+    {
+      "gene": "5090",
+      "tree_sha256": "5d647d71fda07eca3bf45f25fa8f36fcc0cd5f15c35395cc4ba615458894ed0a",
+      "alignment_sha256": "8b4e0eff66539c99f3c384eb0ad86cdbef3aa92903689819b6bb7b058ee2812f"
+    },
+    {
+      "gene": "5206",
+      "tree_sha256": "0ba9a9fd22975dd0362974704b8906f766dfed60fb9db7d86f1a67ea1d007547",
+      "alignment_sha256": "1d1b072409af689ead1c2aa6b83761a5513b4a3db8e841a324dfb473fc503ad6"
+    },
+    {
+      "gene": "5260",
+      "tree_sha256": "708ef8b6b283a95ee99c752dd4f3ee1990f8ac4e1a7efa9c43a422e56287dc38",
+      "alignment_sha256": "056722a5693d4b45c9d177fe514a270d4e69754c490284e8750f0947e5d2bd84"
+    },
+    {
+      "gene": "5304",
+      "tree_sha256": "df802a37bdc9dc169dcfc535090896355d2163c452ade4eea56e6a1fc6139fca",
+      "alignment_sha256": "950afd15d725a31d8aff65d0e1b97406c6ede20980fb00034daaa934fb5d5147"
+    },
+    {
+      "gene": "5318",
+      "tree_sha256": "d43469580697bf803dc5c8fba9fbc90940da81ac9369b2a8237e422d6de65cdd",
+      "alignment_sha256": "f2bf8d27f22682a19cd4e606d13737c0cd68c838f80b372d7c46d61f4d2e1d5d"
+    },
+    {
+      "gene": "5357",
+      "tree_sha256": "7840f16c2b6635a54a663687c241dfcc00406e4cf9c278f5db4e56771a8785e0",
+      "alignment_sha256": "cf84345580fb6aac7aaf9f9191f4562d85eba9afbff126e906e84c1e65aa9ddd"
+    },
+    {
+      "gene": "5562",
+      "tree_sha256": "1c33c7edf63255218c5aa9d562d4811704033ce125e875e052969613e0ff2387",
+      "alignment_sha256": "2e788b859a9bac2329669333f08b36524bc93764923d534edc9faad0e8eca638"
+    },
+    {
+      "gene": "5578",
+      "tree_sha256": "9598c409cc842faae9fe7d3394c2f7c8febbad7cb4818aab14efb9b14261a489",
+      "alignment_sha256": "0bb859611c5e6ebab104dc4ec4ab845004c92c6b725f2a93be340678feee4403"
+    },
+    {
+      "gene": "5594",
+      "tree_sha256": "bb761aa7239d02b6ec596d3e422afb4e4edb87291fb63d62fc0f8871bd093548",
+      "alignment_sha256": "4ad89fd018f1e2f5b4740615bf7fa34c4f84ee9b8b83e94c46da748cfb36727d"
+    },
+    {
+      "gene": "5744",
+      "tree_sha256": "501628bed088b8fbd8324dedeec6419f3f07db18cb3611f5f8e566518b6b99b3",
+      "alignment_sha256": "3591e8614ff0f3b0e39a2f27bcf1afa2fb3211d581aabd9eea8939940974d68d"
+    },
+    {
+      "gene": "5857",
+      "tree_sha256": "8054b42296dc88a619dd98d94d8dd5a540d4a7bc0c876514882e340ba776ee86",
+      "alignment_sha256": "fdd845a62096d7072a9d02d50d2a28d8eae639ec1c1bc5982a1912cad08f6679"
+    },
+    {
+      "gene": "5910",
+      "tree_sha256": "3367ce7432da2e26ab410295524b6e28dfabccf2957e5a9341d631821321a499",
+      "alignment_sha256": "1cb63106e49a2d11c6ac9f83fc2c1b6758255f929c498f22af5fe85f57177770"
+    },
+    {
+      "gene": "5941",
+      "tree_sha256": "e1bc5b38f2152e165a820399d39b21301a6129a30338d4ce527aa95b3dcdea9a",
+      "alignment_sha256": "f99202e0390e1ed0f7e5c62127b47f4189973e3ff005280c061553d8f1a08ff5"
+    },
+    {
+      "gene": "5942",
+      "tree_sha256": "c3538c1fa5539b9a39b8a90a82dac47898657885cd2fd7d03c78671e51c5f3e1",
+      "alignment_sha256": "4f3a93026b2a3ade459427b9cfaf3576c504aa5a25c758fc285037031c1f0e4d"
+    },
+    {
+      "gene": "5945",
+      "tree_sha256": "034493c1a916b7907b70c230461228ad92e55dccbe4884de1055af2fc75c9aef",
+      "alignment_sha256": "287cb9018a5452e961c332aa6ce15861269699a4553ec2cc3182b5b61ad83562"
+    },
+    {
+      "gene": "5958",
+      "tree_sha256": "f2aadf9877f123e4da559db10022068f936a4a176c4146ddc319aec964b02e33",
+      "alignment_sha256": "06ac43d9f382b18443dfa00675b52072154c68a1e4f7eef2f6440b3bfa20d24f"
+    },
+    {
+      "gene": "5968",
+      "tree_sha256": "9553b3dd4ff99d3af2f4870c616a37b1b9bf1391fe494fce3b9d448dc35edf10",
+      "alignment_sha256": "4490fc2ee098403cc387250598d59dfbc72c8ae58ab069649bdf9cd3fdf460a0"
+    },
+    {
+      "gene": "6003",
+      "tree_sha256": "b94d3ef3f69bb66f64579a28c7d33eb485acac14f9a9b706444fbe72f233ce2d",
+      "alignment_sha256": "4660bdf76657664be207b917e05ac76f30b71dd19511dafbe18b6efb5202f93d"
+    },
+    {
+      "gene": "6048",
+      "tree_sha256": "26202e701d59ce2db9077b1b8e52f3f3cdd5800e59d2209778916cb839e4add8",
+      "alignment_sha256": "3dbb4cb05bda6789d4ce3ce5c0763af5799aeb393a16ff86021910247eb47a95"
+    },
+    {
+      "gene": "6068",
+      "tree_sha256": "31bd3f03e9b009cab8cd9d8d7f4ae87f842af45a7de0c4b2cebc86844048fc8e",
+      "alignment_sha256": "e6987fc274f16417e4f213c362411183084962d058d4b9122c01875a429cb9b5"
+    },
+    {
+      "gene": "6110",
+      "tree_sha256": "19e09aab70834d7c73798524ddcf58b9bbd9b46d7de6dcf2da56e1f436251ea1",
+      "alignment_sha256": "e1ccb3bd865621c775c729806b1eee46fdcc6493c0a4c2e90bc98ab4990d6ca9"
+    },
+    {
+      "gene": "6128",
+      "tree_sha256": "4f7e75f87ece0b4fd71d1dfc5b46194c5d834bb1f8de0b9ac74640e0290d0bfa",
+      "alignment_sha256": "44e528f43b78bfb876d7672efb8e07af312478b9105e5369e246b809c540c458"
+    },
+    {
+      "gene": "6227",
+      "tree_sha256": "388ef601071f60d6bbe39d551647b9ec377226e4c01b564f9381a99b87c12253",
+      "alignment_sha256": "f2c13c11966a499f5a2cd96f36b11c4c277a99ed01aa339660760076029ac9e1"
+    },
+    {
+      "gene": "6274",
+      "tree_sha256": "b1bd0f7374146f5c7618b0d2a124cf86c5418a1d87b10825f6d81bc7f00378b4",
+      "alignment_sha256": "e334fc5b073c1853973069e650f0e01b8d459711237c68a3b7dd4b28dbeaff34"
+    },
+    {
+      "gene": "6298",
+      "tree_sha256": "24d28952b246a26cb36258de1321c66d6d07d286d95a77bddf27e3d774d6ad6c",
+      "alignment_sha256": "78aa9884954e1e17d3659c94468693b3439207ef9dac702db940f608a922162a"
+    },
+    {
+      "gene": "6407",
+      "tree_sha256": "8d0b95336ae58b7e322004ed8de77114caa2cb3076c383820402755dc8c3afc8",
+      "alignment_sha256": "143d156a84335d918a12ae92f444321b74e6c1caf1c59bcfc620cab7e3cfe1e6"
+    },
+    {
+      "gene": "6412",
+      "tree_sha256": "908d5cd64caeffbd1fecdf8fdb819bfbb9ed469c7ada7c2b4aa9ec831e7146cc",
+      "alignment_sha256": "8ade84827ed779c378e5548aeb2d72fcce0e58900cc57c6d924299f56a4e9e51"
+    },
+    {
+      "gene": "6432",
+      "tree_sha256": "e78fe964321b0cbd033bbea633aaf2aeb870caca0cf7dd2e3b0bb906d6f79a06",
+      "alignment_sha256": "9da28fd1eade0152fb680e30a29645e298392483dcb547380158920014baef80"
+    },
+    {
+      "gene": "6447",
+      "tree_sha256": "c71f5b2ca21ad412e1f99741e0c3714f6407d46461fcdbad1f765a5c0f7e8c26",
+      "alignment_sha256": "4abf80d28ee33a14df95bdb4f672bfb8fd3ce9d325f75a43d20e0e8d3e451a66"
+    },
+    {
+      "gene": "6449",
+      "tree_sha256": "08dd5975d454c4592c3b75b689b78e480a5ac50c078b0c779cd7c1b282efd4fe",
+      "alignment_sha256": "2c878cb2fb84b4a654b334b122c787e5a7547a7d249bdd02bc9569a713c06637"
+    },
+    {
+      "gene": "6492",
+      "tree_sha256": "22d7163f38478ba10f696656c2fd7763498356e5a93ed29948fcdf1e17cf16a1",
+      "alignment_sha256": "81eae67b316ca936f59567ce6bdfa7bbd41817318098d685d38e67c2a6a8643f"
+    },
+    {
+      "gene": "6498",
+      "tree_sha256": "e83b57895bc6945f16be87af89920275803dd6da4d04663998242e0552a314f3",
+      "alignment_sha256": "9d6defb435ec3a2ad05a7dbc64cc1a7adf328e261e33da686f1010d7f9678815"
+    },
+    {
+      "gene": "6528",
+      "tree_sha256": "85b669291d54a08828a17032fc32a4924f9bc1926a96052e0aab65c16015d3fd",
+      "alignment_sha256": "ca32c2ede00789158651f5bed65817a616114bd4b78aa47cbffdc908168c5bff"
+    },
+    {
+      "gene": "6532",
+      "tree_sha256": "1b6d2194956006c43e49f200bf2fabac99e115e465a61084e2c5724cd09c1caa",
+      "alignment_sha256": "d90287e2ee8d7304d08a5e981e74fc48291d428b530928898c20f615609bed55"
+    },
+    {
+      "gene": "6636",
+      "tree_sha256": "d7e72ace1aadfcf0b4fc98ea124a594b67f8cb3988bea22107dc662225148662",
+      "alignment_sha256": "8204b2b69892bf84be627112a624046b1b97baaa90056bfa31fefc0db4c91b12"
+    },
+    {
+      "gene": "6641",
+      "tree_sha256": "fa83f58d415e147bd3e3066600ff1329ce3d838007004042657f5744ed9b599e",
+      "alignment_sha256": "ba2f0aaa402dc84fde030e0a72301a8f0b066c6a2f93db46f7e9b25f51f73e45"
+    },
+    {
+      "gene": "6649",
+      "tree_sha256": "3198074021dde4c55e0ccc6608a61dacaab24a09f9dde89e6e1b856c4e3955d0",
+      "alignment_sha256": "a5d95418634e26c7a42a97c5c433a6b8d91d58fb8c8a9d1276b2f29c9c476850"
+    },
+    {
+      "gene": "6738",
+      "tree_sha256": "9093f6108aad6522dc7909d64a4323f2e8308457fac70da15b129e0bdc699edc",
+      "alignment_sha256": "13f7f1fc3903fc8371c41e9f9c23f1eaf75a1b71e931c308d8e3796c9acc1789"
+    },
+    {
+      "gene": "6746",
+      "tree_sha256": "041545f7e3e60cb9de4506fcda9797970d176b0b894a18de8f8f4f34f3913705",
+      "alignment_sha256": "99219a52d0a932f045dcd5e4daf8e22d00232e33cd3b05ab9d683eea0d9b46e4"
+    },
+    {
+      "gene": "6780",
+      "tree_sha256": "b67d1afe8812592c341cabd3f5bcc2b955c8901eede112f71c92c56e8978e0a2",
+      "alignment_sha256": "8ba6f0300bed8ed63043962f006f4bb3fdf8a7627cb0a8839f1551f3207912e3"
+    },
+    {
+      "gene": "6825",
+      "tree_sha256": "358b4f256d1d926af75dd4f0911c6db1491351d89210d4a451d1605690f44178",
+      "alignment_sha256": "da4fd4a2d140778c46ce1c6c3de41540c9f2337c05cdae69826115652ff8c2ab"
+    },
+    {
+      "gene": "6886",
+      "tree_sha256": "25947510770493ca7032e03a72300f9542a1eff42fbe03ca495a9146e74bad6d",
+      "alignment_sha256": "436a23f088aa83fd89fb4f9bad0d834e2f533c34d229dd77fac295ec8d9d8de3"
+    },
+    {
+      "gene": "6946",
+      "tree_sha256": "6aff71cc968d2235e279578909355e25433605ed4f36d28203698b2677fa252e",
+      "alignment_sha256": "99b41fb335fef1b5216e74bf86564d185d848028b78ff39e9489f61af976a3f1"
+    },
+    {
+      "gene": "6962",
+      "tree_sha256": "496cd6ef627c7c58d5e6fb5dccca95a36a4a2b4d16ee5553e405f5b842b9c363",
+      "alignment_sha256": "d775b875a0521f02453793a2a5aef221e54f60528d01747063c2457e608289aa"
+    },
+    {
+      "gene": "6969",
+      "tree_sha256": "bc1ae31cce38a136c84723b15597294aabd7bf4b57179825344fbf8f6d759c69",
+      "alignment_sha256": "d123eeb173fb022b03dc29d74c582f27ce340446bd65ebdcb2a27a13ec762648"
+    },
+    {
+      "gene": "7136",
+      "tree_sha256": "2b87190c26d56197fa5d0d4ebb36c16061a8e59023ed9301726f3575cd74189f",
+      "alignment_sha256": "a8eb7ab9ef8bdeed9cf2eda40bb8484099e692f43e8a082d698ac1b40b6e3e9e"
+    },
+    {
+      "gene": "7367",
+      "tree_sha256": "2f3e03eb154f352087ddae75485afdaee9aa7d5f52509d503d773c980bc812ef",
+      "alignment_sha256": "971558b34c03a3563028146baa7696cd11c4dd7664ebc72895d468ac748a4fdd"
+    },
+    {
+      "gene": "7371",
+      "tree_sha256": "96b37a6754c1bde8fbda590bf2bf0a0230fd47a0624002cac80e0042d491d92a",
+      "alignment_sha256": "f333e93dbc4d918a43bc4943148d175a6d72a3ae3a9ee853e17adf5809b44967"
+    }
+  ],
+  "tree_seconds": 11.314694333996158,
+  "total_seconds": 51.45077469901298,
+  "no_mixture_queries_or_truth_used_for_fitting_or_thresholds": true,
+  "shared_reference_only_phylogenetic_scaffold": true
+}

@@ -1,0 +1,829 @@
+{
+  "balanced": {
+    "threshold": 0.75,
+    "species": 21,
+    "known_correct_acceptance": 0.8095238095238095,
+    "absent_species_rejection": 0.9523809523809523,
+    "known_species_any_wrong_order": 0.0,
+    "balanced_reference_utility": 0.8809523809523809
+  },
+  "specificity": {
+    "threshold": 0.82,
+    "species": 21,
+    "known_correct_acceptance": 0.7142857142857143,
+    "absent_species_rejection": 1.0,
+    "known_species_any_wrong_order": 0.0,
+    "balanced_reference_utility": 0.8571428571428572
+  },
+  "specificity_target_met": true,
+  "curve": [
+    {
+      "threshold": 0.0,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.6190476190476191,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.01,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5714285714285714,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.02,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5714285714285714,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.03,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5714285714285714,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.04,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5714285714285714,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.05,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5238095238095238,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.06,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.5238095238095238,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.07,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.08,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.09,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.1,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.11,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.12,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.13,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.14,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.15,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.16,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.17,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.18,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.19,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.2,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.21,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.22,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.23,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.24,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.25,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.26,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.27,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.28,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.29,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.3,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.31,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.32,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.33,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.47619047619047616,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.34,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.38095238095238093,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.35,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.3333333333333333,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.36,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.3333333333333333,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.37,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.0,
+      "known_species_any_wrong_order": 0.3333333333333333,
+      "balanced_reference_utility": 0.47619047619047616
+    },
+    {
+      "threshold": 0.38,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.3333333333333333,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.39,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.4,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.41,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.42,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.43,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.44,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.047619047619047616,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5
+    },
+    {
+      "threshold": 0.45,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.09523809523809523,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5238095238095237
+    },
+    {
+      "threshold": 0.46,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.09523809523809523,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5238095238095237
+    },
+    {
+      "threshold": 0.47,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.09523809523809523,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5238095238095237
+    },
+    {
+      "threshold": 0.48,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.09523809523809523,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5238095238095237
+    },
+    {
+      "threshold": 0.49,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.14285714285714285,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5476190476190476
+    },
+    {
+      "threshold": 0.5,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.14285714285714285,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5476190476190476
+    },
+    {
+      "threshold": 0.51,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.14285714285714285,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5476190476190476
+    },
+    {
+      "threshold": 0.52,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.23809523809523808,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5952380952380952
+    },
+    {
+      "threshold": 0.53,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.23809523809523808,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5952380952380952
+    },
+    {
+      "threshold": 0.54,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.23809523809523808,
+      "known_species_any_wrong_order": 0.2857142857142857,
+      "balanced_reference_utility": 0.5952380952380952
+    },
+    {
+      "threshold": 0.55,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.3333333333333333,
+      "known_species_any_wrong_order": 0.23809523809523808,
+      "balanced_reference_utility": 0.6428571428571428
+    },
+    {
+      "threshold": 0.56,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.3333333333333333,
+      "known_species_any_wrong_order": 0.23809523809523808,
+      "balanced_reference_utility": 0.6428571428571428
+    },
+    {
+      "threshold": 0.57,
+      "species": 21,
+      "known_correct_acceptance": 0.9523809523809523,
+      "absent_species_rejection": 0.38095238095238093,
+      "known_species_any_wrong_order": 0.23809523809523808,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.58,
+      "species": 21,
+      "known_correct_acceptance": 0.9047619047619048,
+      "absent_species_rejection": 0.38095238095238093,
+      "known_species_any_wrong_order": 0.23809523809523808,
+      "balanced_reference_utility": 0.6428571428571428
+    },
+    {
+      "threshold": 0.59,
+      "species": 21,
+      "known_correct_acceptance": 0.9047619047619048,
+      "absent_species_rejection": 0.42857142857142855,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.6,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.42857142857142855,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.6428571428571428
+    },
+    {
+      "threshold": 0.61,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.47619047619047616,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.62,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.47619047619047616,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.63,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.47619047619047616,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.64,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.5714285714285714,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.7142857142857142
+    },
+    {
+      "threshold": 0.65,
+      "species": 21,
+      "known_correct_acceptance": 0.8571428571428571,
+      "absent_species_rejection": 0.6666666666666666,
+      "known_species_any_wrong_order": 0.19047619047619047,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.66,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.7142857142857143,
+      "known_species_any_wrong_order": 0.14285714285714285,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.67,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.7142857142857143,
+      "known_species_any_wrong_order": 0.14285714285714285,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.68,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.7142857142857143,
+      "known_species_any_wrong_order": 0.14285714285714285,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.69,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.7619047619047619,
+      "known_species_any_wrong_order": 0.14285714285714285,
+      "balanced_reference_utility": 0.7857142857142857
+    },
+    {
+      "threshold": 0.7,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.8095238095238095,
+      "known_species_any_wrong_order": 0.14285714285714285,
+      "balanced_reference_utility": 0.8095238095238095
+    },
+    {
+      "threshold": 0.71,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.8571428571428571,
+      "known_species_any_wrong_order": 0.09523809523809523,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.72,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.8571428571428571,
+      "known_species_any_wrong_order": 0.09523809523809523,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.73,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.8571428571428571,
+      "known_species_any_wrong_order": 0.09523809523809523,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.74,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.9047619047619048,
+      "known_species_any_wrong_order": 0.047619047619047616,
+      "balanced_reference_utility": 0.8571428571428572
+    },
+    {
+      "threshold": 0.75,
+      "species": 21,
+      "known_correct_acceptance": 0.8095238095238095,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8809523809523809
+    },
+    {
+      "threshold": 0.76,
+      "species": 21,
+      "known_correct_acceptance": 0.7619047619047619,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428571
+    },
+    {
+      "threshold": 0.77,
+      "species": 21,
+      "known_correct_acceptance": 0.7619047619047619,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428571
+    },
+    {
+      "threshold": 0.78,
+      "species": 21,
+      "known_correct_acceptance": 0.7619047619047619,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428571
+    },
+    {
+      "threshold": 0.79,
+      "species": 21,
+      "known_correct_acceptance": 0.7619047619047619,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428571
+    },
+    {
+      "threshold": 0.8,
+      "species": 21,
+      "known_correct_acceptance": 0.7142857142857143,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.81,
+      "species": 21,
+      "known_correct_acceptance": 0.7142857142857143,
+      "absent_species_rejection": 0.9523809523809523,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.82,
+      "species": 21,
+      "known_correct_acceptance": 0.7142857142857143,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8571428571428572
+    },
+    {
+      "threshold": 0.83,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.84,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.85,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.86,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.87,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.88,
+      "species": 21,
+      "known_correct_acceptance": 0.6666666666666666,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.8333333333333333
+    },
+    {
+      "threshold": 0.89,
+      "species": 21,
+      "known_correct_acceptance": 0.5714285714285714,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.7857142857142857
+    },
+    {
+      "threshold": 0.9,
+      "species": 21,
+      "known_correct_acceptance": 0.5238095238095238,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.91,
+      "species": 21,
+      "known_correct_acceptance": 0.5238095238095238,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.7619047619047619
+    },
+    {
+      "threshold": 0.92,
+      "species": 21,
+      "known_correct_acceptance": 0.47619047619047616,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.7380952380952381
+    },
+    {
+      "threshold": 0.93,
+      "species": 21,
+      "known_correct_acceptance": 0.38095238095238093,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6904761904761905
+    },
+    {
+      "threshold": 0.94,
+      "species": 21,
+      "known_correct_acceptance": 0.38095238095238093,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6904761904761905
+    },
+    {
+      "threshold": 0.95,
+      "species": 21,
+      "known_correct_acceptance": 0.38095238095238093,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6904761904761905
+    },
+    {
+      "threshold": 0.96,
+      "species": 21,
+      "known_correct_acceptance": 0.38095238095238093,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6904761904761905
+    },
+    {
+      "threshold": 0.97,
+      "species": 21,
+      "known_correct_acceptance": 0.3333333333333333,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6666666666666666
+    },
+    {
+      "threshold": 0.98,
+      "species": 21,
+      "known_correct_acceptance": 0.2857142857142857,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.6428571428571428
+    },
+    {
+      "threshold": 0.99,
+      "species": 21,
+      "known_correct_acceptance": 0.19047619047619047,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.5952380952380952
+    },
+    {
+      "threshold": 1.0,
+      "species": 21,
+      "known_correct_acceptance": 0.0,
+      "absent_species_rejection": 1.0,
+      "known_species_any_wrong_order": 0.0,
+      "balanced_reference_utility": 0.5
+    }
+  ]
+}

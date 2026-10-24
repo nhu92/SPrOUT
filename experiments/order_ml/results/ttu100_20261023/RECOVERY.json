@@ -1,0 +1,18 @@
+{
+  "reason": "Normalize reference leaf IDs only; preserve raw query orientation IDs",
+  "sample": "09x30x01x04x18x13x22x08x19x15",
+  "index": 35,
+  "original_failure_preserved": true,
+  "checkpoint_sha256": "33cdcd483df7f29102fb3315648aff51cb87bdd68299a2785c816def5e7ff6ff",
+  "model_freeze_sha256": "203ad5f65ec1284c72cbcd2d8a5b67dd509ddb779bad75fab5efefc36d91a202",
+  "thresholds_sha256": "4d034eaeeb6e9ecd7b8684bcbd19cd3f86b16a2da477b0d673535cc9207fc087",
+  "original_frozen_source_unchanged": true,
+  "other_99_predictions_reused": true,
+  "mixture_truth_not_used_for_repair": true,
+  "new_threshold_selection": false,
+  "repair_source_sha256": {
+    "recover.py": "09ee547cac0261e71763a2f026e2bbec11fcda377ef4c94e6b6efa3f15c0e8f7",
+    "leaves.py": "473974f667b0f97d4f64cf9c1fcacb26e01fdf39922cec3419da8b15d93979ee"
+  },
+  "started_utc": "2026-10-24T21:58:02.886968+00:00"
+}

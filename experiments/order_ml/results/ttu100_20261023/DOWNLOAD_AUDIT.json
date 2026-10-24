@@ -1,0 +1,8 @@
+{
+  "remote_archive_sha256": "00f1bce2365855813e69050bc1053764fb54a89b44c756bbe62795901382ba2a",
+  "local_archive_sha256": "00f1bce2365855813e69050bc1053764fb54a89b44c756bbe62795901382ba2a",
+  "safe_extraction_filter": "data",
+  "all100_raw_scores_reproduced": true,
+  "truth_uploaded": false,
+  "source_sha256_unchanged": true
+}
